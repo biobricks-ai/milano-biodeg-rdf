@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-07-22T17:43:00Z",
+  "source_page": "https://www.nite.go.jp/en/chem/qsar/evaluation.html",
+  "source_file": "https://www.nite.go.jp/data/000064112.xlsx",
+  "source_file_bytes": 153084,
+  "source_status": "publicly-downloadable",
+  "claimed_by_source_brick": "CC BY 4.0",
+  "verified_license": null,
+  "terms_url": "https://www.nite.go.jp/en/homepage/index.html",
+  "terms_finding": "NITE states that site information and materials are copyright-protected and that copying, publishing, or transmitting them requires permission except where copyright law permits. The source page and workbook expose no CC BY notice or other affirmative reuse grant.",
+  "verdict": "publication-permission-required",
+  "required_action": "Obtain written permission from NITE before publishing source-derived RDF."
+}

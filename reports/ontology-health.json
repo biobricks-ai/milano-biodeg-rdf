@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "evaluation_scope": {
+    "method": "complete private local artifact parse",
+    "artifact_committed": false,
+    "reason": "NITE reuse permission is required"
+  },
+  "score": 100.0,
+  "passed": true,
+  "counts": {
+    "triples": 18753,
+    "subjects": 2514,
+    "predicates": 16,
+    "classes": 5,
+    "typed_subjects": 2514,
+    "labeled_typed_subjects": 2513,
+    "blank_nodes": 0,
+    "identifier_subjects": 0,
+    "linked_identifier_subjects": 0,
+    "measurements": 1255,
+    "measurements_with_units": 1255,
+    "provenance_subjects": 1256
+  },
+  "metrics": {
+    "blank_node_ratio": 0.0,
+    "measurement_without_unit_ratio": 0.0,
+    "novel_class_ratio": 0.0,
+    "novel_predicate_ratio": 0.0,
+    "unlabeled_typed_ratio": 0.000398,
+    "unlinked_identifier_ratio": 0.0,
+    "untyped_subject_ratio": 0.0
+  },
+  "findings": [],
+  "vocabulary": {"novel_classes": [], "novel_predicates": []}
+}

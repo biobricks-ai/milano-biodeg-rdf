@@ -1,0 +1,23 @@
+{
+  "status": "blocked-source-reuse-permission",
+  "profile": "code-only-experimental-transformation",
+  "local_build": "pass",
+  "artifact_publication": "prohibited-without-permission",
+  "source_license": null,
+  "incorrect_source_brick_claim": "CC BY 4.0",
+  "reason": "The current NITE terms do not grant CC BY reuse and require permission to copy or publish site materials.",
+  "canonical_relationship": "distinct quantitative NITE BOD evidence with substantial ready-biodeg/ECHA overlap",
+  "source_rows": 1259,
+  "eligible_records": 1255,
+  "converted_records": 1255,
+  "measurements": 1255,
+  "standard_inchikey_rows": 1189,
+  "cas_fallback_rows": 66,
+  "local_rdf_lines": 18754,
+  "local_distinct_rdf_triples": 18753,
+  "record_count_coverage": 1.0,
+  "mapped_cell_coverage": 0.5913935730194082,
+  "accounted_cell_coverage": 1.0,
+  "ontology_score": 100.0,
+  "tests": "5 passed"
+}

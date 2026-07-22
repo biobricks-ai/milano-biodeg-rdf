@@ -1,0 +1,14 @@
+{
+  "method": "standard InChIKey intersection over locally available source tables",
+  "milano_source_rows": 1259,
+  "milano_parseable_unique_compounds": 1189,
+  "ready_biodeg_shared_compounds": 1043,
+  "ready_biodeg_unique_to_milano": 146,
+  "ready_biodeg_label_agreements": 1019,
+  "ready_biodeg_label_conflicts": 24,
+  "echa_shared_compounds": 495,
+  "echa_unique_to_milano": 694,
+  "echa_label_agreements": 373,
+  "echa_label_conflicts": 122,
+  "finding": "Not a strict duplicate: the NITE table supplies quantitative maximum BOD percentages and 146 structures outside ready-biodeg. It substantially overlaps both graphs, so any future deployment must preserve NITE source qualification and must not merge outcomes as unqualified chemical facts."
+}

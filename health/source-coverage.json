@@ -1,0 +1,8 @@
+{
+  "thresholds": {
+    "record_count_coverage": 0.99,
+    "identifier_row_coverage": 0.99,
+    "mapped_cell_coverage": 0.55,
+    "accounted_cell_coverage": 1.0
+  }
+}

@@ -1,0 +1,6 @@
+/.venv/
+/.pytest_cache/
+/brick/
+/reports/local-build-*.json
+__pycache__/
+*.pyc

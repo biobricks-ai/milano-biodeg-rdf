@@ -1,0 +1,9 @@
+{
+  "source_semantics": "NITE CSCL biodegradation test results, filtered to OECD 301C/301C_v",
+  "qsar_predictions_present": false,
+  "published_table_rows": 1259,
+  "aggregation": "The source brick groups raw tests by CAS/SMILES/name and retains maximum BOD percentage.",
+  "aggregation_defect": "Duration, year, guideline, and source are selected independently with first(), so duration/year cannot be proven to describe the row's maximum BOD result.",
+  "modeling_decision": "Represent maximum reported experimental BOD percentage and source guideline only. Do not publish duration/year as measurement context and do not assert the source-derived RB/NRB label as an independently observed endpoint.",
+  "oecd_301_reference": "https://doi.org/10.1787/9789264070349-en"
+}
