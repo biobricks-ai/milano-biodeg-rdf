@@ -1,0 +1,11 @@
+stages:
+  validate-code-only:
+    cmd: pytest -q
+    deps:
+      - stages/convert.py
+      - tests/test_convert.py
+      - tests/test_health_contract.py
+      - health/source-audit.json
+      - health/model-audit.json
+      - health/duplicate-audit.json
+    desc: Validate the permission gate and converter without producing or publishing source-derived RDF.

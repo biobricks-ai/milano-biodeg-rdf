@@ -1,0 +1,29 @@
+schema: '2.0'
+stages:
+  validate-code-only:
+    cmd: pytest -q
+    deps:
+    - path: health/duplicate-audit.json
+      hash: md5
+      md5: 26eff9d0a36e47bcca22d9bcf3df67e4
+      size: 753
+    - path: health/model-audit.json
+      hash: md5
+      md5: f7e5925a9aa39503baab733a6e02a253
+      size: 773
+    - path: health/source-audit.json
+      hash: md5
+      md5: 9da061b7f727a9bc73d71e3a21561ff2
+      size: 820
+    - path: stages/convert.py
+      hash: md5
+      md5: 16cfe758820f47a116ce8dce794dfd3c
+      size: 11122
+    - path: tests/test_convert.py
+      hash: md5
+      md5: 24c4433e2e6b35415799de5b3ff62008
+      size: 3068
+    - path: tests/test_health_contract.py
+      hash: md5
+      md5: 39b4de7fdc53ffc3f6eeb82f506313eb
+      size: 1653
